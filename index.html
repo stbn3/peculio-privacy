@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peculio · Política de privacidad / Privacy policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.6; color: #191c1c; background: #fafdfc; }
+  h1 { font-weight: 500; color: #006a6a; margin-bottom: 4px; }
+  h2 { font-weight: 500; margin-top: 32px; }
+  .meta { color: #3f4948; margin-top: 0; }
+  .lang { margin: 16px 0 32px; }
+  .lang a { color: #006a6a; margin-right: 16px; }
+  hr { border: none; border-top: 1px solid #dae5e4; margin: 56px 0; }
+  ul { padding-left: 22px; }
+</style>
+</head>
+<body>
+
+
+<section id="es" lang="es">
+<h1>Política de privacidad de Peculio</h1>
+<p class="meta">Última actualización: 14 de diciembre de 2026</p>
+<p class="lang"><a href="#es">Español</a><a href="#en">English</a></p>
+
+<p>Peculio es una app de finanzas personales que funciona en tu dispositivo. Esta política explica qué datos trata y dónde quedan. Resumen: <strong>tus datos no salen de tu móvil salvo que tú subas una copia cifrada o actives la sincronización con tu propio Google Drive (siempre cifrados de extremo a extremo), y nosotros no recibimos ninguno.</strong></p>
+
+<h2>Responsable</h2>
+<p>Peculio. Contacto: <a href="mailto:stbn368@gmail.com">stbn368@gmail.com</a>.</p>
+
+<h2>Datos que introduces</h2>
+<p>Movimientos (importes, fechas, notas), categorías, presupuestos, reglas recurrentes y ajustes. Se guardan solo en tu dispositivo, en una base de datos cifrada (SQLCipher) cuya clave está protegida por el almacén de claves de Android (Android Keystore). No hay cuenta de usuario ni servidores de Peculio: no podemos ver, recuperar ni compartir estos datos.</p>
+
+<h2>Lo que Peculio no hace</h2>
+<ul>
+  <li>No muestra publicidad ni incluye SDK de anuncios.</li>
+  <li>No incluye analítica, seguimiento ni informes de errores enviados a terceros.</li>
+  <li>No pide acceso a contactos, ubicación, cámara, micrófono ni archivos (salvo el archivo que tú elijas al exportar o importar una copia).</li>
+  <li>No vende ni cede datos a nadie.</li>
+</ul>
+
+<h2>Copias de seguridad</h2>
+<ul>
+  <li><strong>En archivo:</strong> la copia se cifra en el móvil con AES-256-GCM usando una contraseña que eliges tú. Tú decides dónde guardar el archivo.</li>
+  <li><strong>Copia automática diaria (opcional, desactivada por defecto):</strong> si la activas, cada noche se guarda una copia cifrada en la carpeta de tu dispositivo que elijas y se borra la anterior. Para poder hacerla sin pedirte nada, la contraseña se guarda cifrada en el propio dispositivo (con una clave protegida por el Android Keystore); nunca sale de él. Al desactivarla se borra.</li>
+  <li><strong>En Google Drive (opcional):</strong> solo si lo activas, la app sube esa misma copia ya cifrada a una carpeta oculta y privada de la app en tu Drive (permiso <code>drive.appdata</code>). Peculio no puede ver el resto de tus archivos, y Google solo almacena datos cifrados que no puede leer. El acceso se concede con tu cuenta de Google, la app no guarda tu contraseña y el permiso de acceso se mantiene solo en memoria. A este servicio se aplica además la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</li>
+</ul>
+
+<h2>Sincronización entre dispositivos (opcional)</h2>
+<p>Desactivada por defecto. Si la activas en <em>Ajustes → Cuenta y sincronización</em>, cada dispositivo guarda sus datos en la misma carpeta oculta y privada de la app en tu Google Drive (permiso <code>drive.appdata</code>) para que tus otros dispositivos los reciban. Antes de salir del dispositivo, los datos se cifran con AES-256-GCM usando una clave derivada (PBKDF2) de una frase de sincronización que solo tú conoces: Google y nosotros solo vemos archivos ilegibles. La frase no se guarda en ningún sitio; en cada dispositivo se guarda la clave derivada, cifrada con una clave protegida por el Android Keystore. Cada archivo recibido se verifica (autenticidad y contenido) antes de aplicarlo. Mientras esté activada, la app sincroniza en segundo plano cada 15 minutos cuando hay conexión y al abrirla o cerrarla. Puedes dejar de sincronizar en un dispositivo o borrar todos los datos de sincronización de tu Drive desde esa misma pantalla.</p>
+
+<h2>Compras (Peculio Pro)</h2>
+<p>Las suscripciones y el pago único los gestiona Google Play. Peculio no recibe tus datos de pago; solo consulta a Google Play si tienes una compra activa para desbloquear las funciones Pro.</p>
+
+<h2>Bloqueo con PIN y huella</h2>
+<p>El PIN se guarda derivado y cifrado en el dispositivo. La huella o el reconocimiento facial los gestiona Android: la app nunca accede a tus datos biométricos.</p>
+
+<h2>Permisos</h2>
+<ul>
+  <li><strong>Internet / estado de red:</strong> solo para Google Drive (copias y sincronización, si las usas) y Google Play.</li>
+  <li><strong>Biometría:</strong> para desbloquear la app con tu huella, si lo activas.</li>
+  <li><strong>Inicio del dispositivo, servicios en primer plano y mantener activo:</strong> los usa el sistema de tareas en segundo plano de Android para crear los movimientos recurrentes en su fecha y, si la activas, sincronizar.</li>
+</ul>
+
+<h2>Conservación y borrado</h2>
+<p>Los datos permanecen en tu dispositivo hasta que los borres. Puedes eliminarlo todo desde <em>Ajustes → Borrar todos los datos</em> o desinstalando la app. Las copias y los datos de sincronización en Drive se borran desde la propia app o en Google Drive → Configuración → Administrar aplicaciones → Peculio → Eliminar datos ocultos de la aplicación.</p>
+
+<h2>Menores</h2>
+<p>Peculio no está dirigida a menores de 16 años.</p>
+
+<h2>Tus derechos</h2>
+<p>Como no recibimos datos personales tuyos, no tenemos datos que consultar, corregir o borrar en tu nombre: todos están bajo tu control en el dispositivo. Para cualquier duda, escríbenos a <a href="mailto:stbn368@gmail.com">stbn368@gmail.com</a>. También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+
+<h2>Cambios</h2>
+<p>Si esta política cambia, se publicará aquí con una nueva fecha de actualización.</p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Peculio privacy policy</h1>
+<p class="meta">Last updated: 14 December 2026</p>
+<p class="lang"><a href="#es">Español</a><a href="#en">English</a></p>
+
+<p>Peculio is a personal finance app that runs on your device. This policy explains what data it handles and where it stays. In short: <strong>your data never leaves your phone unless you upload an encrypted backup or turn on sync with your own Google Drive (always end-to-end encrypted), and we receive none of it.</strong></p>
+
+<h2>Controller</h2>
+<p>Peculio. Contact: <a href="mailto:stbn368@gmail.com">stbn368@gmail.com</a>.</p>
+
+<h2>Data you enter</h2>
+<p>Transactions (amounts, dates, notes), categories, budgets, recurring rules and settings. They are stored only on your device, in an encrypted database (SQLCipher) whose key is protected by the Android Keystore. There is no user account and no Peculio server: we cannot see, recover or share this data.</p>
+
+<h2>What Peculio does not do</h2>
+<ul>
+  <li>No advertising and no ad SDKs.</li>
+  <li>No analytics, tracking or crash reports sent to third parties.</li>
+  <li>No access to contacts, location, camera, microphone or files (other than the file you pick when exporting or importing a backup).</li>
+  <li>No selling or sharing of data with anyone.</li>
+</ul>
+
+<h2>Backups</h2>
+<ul>
+  <li><strong>To a file:</strong> the backup is encrypted on the phone with AES-256-GCM using a password you choose. You decide where the file goes.</li>
+  <li><strong>Daily automatic backup (optional, off by default):</strong> if you turn it on, every night an encrypted backup is saved to a folder on your device that you choose and the previous one is deleted. So it can run unattended, the password is stored encrypted on the device (with a key protected by the Android Keystore); it never leaves the device. Turning the feature off deletes it.</li>
+  <li><strong>To Google Drive (optional):</strong> only when you choose to, the app uploads that same encrypted backup to a hidden, app-private folder in your Drive (<code>drive.appdata</code> scope). Peculio cannot see your other files, and Google only stores encrypted data it cannot read. Access is granted with your Google account; the app never stores your password and keeps the access token in memory only. <a href="https://policies.google.com/privacy">Google's privacy policy</a> also applies to that service.</li>
+</ul>
+
+<h2>Sync across devices (optional)</h2>
+<p>Off by default. If you turn it on in <em>Settings → Account &amp; sync</em>, each device saves its data to the same hidden, app-private folder in your Google Drive (<code>drive.appdata</code> scope) so your other devices receive it. Before leaving the device, the data is encrypted with AES-256-GCM using a key derived (PBKDF2) from a sync passphrase only you know: Google and we only see unreadable files. The passphrase is never stored; each device keeps the derived key, encrypted with a key protected by the Android Keystore. Every received file is verified (authenticity and content) before it is applied. While it is on, the app syncs in the background every 15 minutes when online and when you open or close it. You can stop syncing on a device or delete all sync data from your Drive on that same screen.</p>
+
+<h2>Purchases (Peculio Pro)</h2>
+<p>Subscriptions and the one-time purchase are handled by Google Play. Peculio never receives your payment details; it only asks Google Play whether you have an active purchase in order to unlock Pro features.</p>
+
+<h2>PIN and biometric lock</h2>
+<p>The PIN is stored derived and encrypted on the device. Fingerprint or face unlock is handled by Android: the app never accesses biometric data.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Internet / network state:</strong> only for Google Drive (backups and sync, if you use them) and Google Play.</li>
+  <li><strong>Biometrics:</strong> to unlock the app with your fingerprint, if you turn it on.</li>
+  <li><strong>Boot completed, foreground service and wake lock:</strong> used by Android's background task system to create recurring transactions on their date and, if you turn it on, to sync.</li>
+</ul>
+
+<h2>Retention and deletion</h2>
+<p>Data stays on your device until you delete it. You can erase everything from <em>Settings → Erase all data</em> or by uninstalling the app. Drive backups and sync data can be deleted from the app or in Google Drive → Settings → Manage apps → Peculio → Delete hidden app data.</p>
+
+<h2>Children</h2>
+<p>Peculio is not directed at children under 16.</p>
+
+<h2>Your rights</h2>
+<p>Because we receive no personal data from you, we hold nothing to access, correct or erase on your behalf: everything is under your control on the device. For any question, write to <a href="mailto:stbn368@gmail.com">stbn368@gmail.com</a>. You may also complain to your data protection authority.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published here with a new date.</p>
+</section>
+
+</body>
+</html>
